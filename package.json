@@ -1,0 +1,41 @@
+{
+  "name": "framework-silhouette-v4",
+  "version": "4.0.0",
+  "description": "Framework empresarial inteligente con 46+ equipos especializados, auto-optimización y workflows dinámicos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node EnhancedSystemTest.js",
+    "demo": "node RealTimeAutoOptimizationDemo.js",
+    "demo:dynamic": "node team-workflows/DynamicSystemDemo.js",
+    "test:integration": "node team-workflows/IntegrationTests.js",
+    "test:phase3": "node team-workflows/phase3/Phase3Tests.js",
+    "test:all": "node test.js",
+    "dev": "node simple_test.js"
+  },
+  "keywords": [
+    "framework",
+    "workflow",
+    "optimization",
+    "ai",
+    "dynamic",
+    "enterprise",
+    "business",
+    "process-improvement",
+    "automation",
+    "teams"
+  ],
+  "author": "Silhouette Anónimo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haroldfabla2-hue/framework-silhouette-v4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haroldfabla2-hue/framework-silhouette-v4/issues"
+  },
+  "homepage": "https://github.com/haroldfabla2-hue/framework-silhouette-v4#readme"
+}
